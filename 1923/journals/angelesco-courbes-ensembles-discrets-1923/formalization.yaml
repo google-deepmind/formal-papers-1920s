@@ -1,0 +1,71 @@
+version: "v0.4"
+project:
+  name: "angelesco-courbes-ensembles-discrets-1923"
+  description: "Lean 4 (v4.36.0) formalization of D\u00e9termination de certaines courbes par des ensembles discrets de points"
+  authors:
+    - "Formal Papers Project"
+  license: "Apache-2.0"
+sources:
+  - title: "D\u00e9termination de certaines courbes par des ensembles discrets de points"
+    authors:
+      - "Aurel Angelesco"
+    id: "angelesco-courbes-ensembles-discrets-1923"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1923
+    url: "https://doi.org/10.24033/bsmf.1038"
+    source_category: "journals"
+    doi: "10.24033/bsmf.1038"
+    venue: "Bulletin de la Societe Mathematique de France, tome 51 (1923), p. 236-238"
+    note: "Public domain in the United States: first published 1923, before 1931 (US copyright term expired)."
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini"
+status:
+  scope: "complete"
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "ode_implies_shift_recurrence"
+      file: "Papers/angelesco_courbes_ensembles_discrets_1923/Main.lean"
+      sorry_count: 0
+    - declaration: "shift_coeffs_unique_of_distinct_exp"
+      file: "Papers/angelesco_courbes_ensembles_discrets_1923/Main.lean"
+      sorry_count: 0
+    - declaration: "real_ode_shiftPoly_real_coeffs"
+      file: "Papers/angelesco_courbes_ensembles_discrets_1923/Main.lean"
+      sorry_count: 0
+    - declaration: "real_basis_solves_ode"
+      file: "Papers/angelesco_courbes_ensembles_discrets_1923/Main.lean"
+      sorry_count: 0
+    - declaration: "recurrence_points_on_curve"
+      file: "Papers/angelesco_courbes_ensembles_discrets_1923/Main.lean"
+      sorry_count: 0
+    - declaration: "exists_unique_curve_of_det_ne_zero"
+      file: "Papers/angelesco_courbes_ensembles_discrets_1923/Main.lean"
+      sorry_count: 0
+    - declaration: "pompeiu_shiftPoly_eq"
+      file: "Papers/angelesco_courbes_ensembles_discrets_1923/Main.lean"
+      sorry_count: 0
+    - declaration: "pompeiu_ratio_eq"
+      file: "Papers/angelesco_courbes_ensembles_discrets_1923/Main.lean"
+      sorry_count: 0
+    - declaration: "pompeiu_theorem"
+      file: "Papers/angelesco_courbes_ensembles_discrets_1923/Main.lean"
+      sorry_count: 0
+    - declaration: "pompeiu_curve_of_k"
+      file: "Papers/angelesco_courbes_ensembles_discrets_1923/Main.lean"
+      sorry_count: 0
+    - declaration: "non_vacuity_pompeiu_examples"
+      file: "Papers/angelesco_courbes_ensembles_discrets_1923/Main.lean"
+      sorry_count: 0
+review:
+  status: "agent-reviewed"
