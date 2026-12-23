@@ -1,0 +1,39 @@
+version: "v0.4"
+
+project:
+  name: "Papers.mirimanoff_ballot_paths"
+  description: "Mirimanoff's comparison of ballot correspondences and antidiagonal factorization of monotone paths."
+  authors: ["Yuanhongde Wang"]
+  license: "Apache-2.0"
+
+sources:
+  - title: "A propos de l’interprétation géométrique du problème du scrutin"
+    authors: ["D. Mirimanoff"]
+    id: "10.5169/seals-19739"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1923
+    url: "https://doi.org/10.5169/seals-19739"
+    source_category: "journals"
+    language: "fr"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers-1800s/tree/main/1887/journals/andre-ballot"
+    relationship: "other"
+  - id: "https://github.com/leanprover-community/mathlib4/blob/b19a33db3379b26e9dd8e640ee93c4f0548fca0a/Mathlib/Data/Nat/Choose/Vandermonde.lean"
+    relationship: "other"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models: ["OpenAI GPT-6.2 Astra (Max)"]
+
+status:
+  scope: "Both ballot maps, the first-tie involution and example, path enumeration, the antidiagonal cut bijection and the sum of squares."
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "unchecked"
